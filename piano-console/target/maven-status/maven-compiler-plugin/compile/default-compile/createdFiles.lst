@@ -1,0 +1,6 @@
+com\example\piano\sound\SoundPlayer.class
+com\example\piano\Main.class
+com\example\piano\core\PianoKey.class
+com\example\piano\sound\MidiPlayer.class
+com\example\piano\ui\ConsoleUI.class
+com\example\piano\core\Piano.class
